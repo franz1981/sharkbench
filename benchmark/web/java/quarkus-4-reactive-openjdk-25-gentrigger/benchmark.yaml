@@ -1,0 +1,14 @@
+language: Java
+mode: OpenJDK
+version:
+  - '25'
+version_regex:
+  Dockerfile: 'openjdk-(\d+)'
+  pom.xml: '<maven\.compiler\.release>(\d+)<\/maven\.compiler\.release>'
+framework: Quarkus
+framework_website: https://quarkus.io
+framework_flavor: Reactive
+framework_version:
+  - '4'
+
+extended_warmup: true
